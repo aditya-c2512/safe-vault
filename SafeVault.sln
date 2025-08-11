@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SafeVault", "SafeVault\SafeVault.csproj", "{355530AA-3D0E-476F-BA7E-017B60E482FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{355530AA-3D0E-476F-BA7E-017B60E482FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{355530AA-3D0E-476F-BA7E-017B60E482FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{355530AA-3D0E-476F-BA7E-017B60E482FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{355530AA-3D0E-476F-BA7E-017B60E482FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
